@@ -1,0 +1,11 @@
+<launch>
+<!-- <include file="/home/teddy/workspace/src/turtlebot3_simulations/turtlebot3_gazebo/launch/turtlebot3_empty_world.launch">
+</include> -->
+<include file="/home/teddy/workspace/src/turtlebot3_simulations/turtlebot3_gazebo/launch/turtlebot3_stage_1.launch">
+</include>
+<node name="bouger" pkg="tp_ros" type="bouger" respawn="true" />
+<node name="point_and_shoot" pkg="tp_ros" type="point_and_shoot" respawn="true" />
+<node name="move_to_center" pkg="tp_ros" type="move_to_center" respawn="true" />
+<param name="vitesse_lineaire" type="double" value="0.1" />
+<param name="vitesse_angulaire" type="double" value="0.1" />
+</launch>

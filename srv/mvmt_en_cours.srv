@@ -1,0 +1,7 @@
+int8 duration
+---
+string etat
+int8 bouger
+float64 x
+float64 y
+float64 angle
